@@ -12,7 +12,7 @@
         <link rel="stylesheet" href="css/splashscreen.css?v=20261002-2">
         <link rel="stylesheet" href="css/navigation.css?v=20261002-4">
         <link rel="stylesheet" href="css/typography.css">
-        <link rel="stylesheet" href="css/layout.css?v=20261002-9">
+        <link rel="stylesheet" href="css/layout.css?v=20261205-1">
         <link rel="stylesheet" href="css/components.css?v=20261002-13">
         <link rel="stylesheet" href="css/gallery.css?v=20261002-1">
         <link rel="stylesheet" href="css/lightbox.css?v=20261002-1">
@@ -32,7 +32,7 @@
     <script src="scripts/loader.js?v=20261002-4" defer></script>
     <script src="scripts/image-lazy.js" defer></script>
     <script src="scripts/menu.js" defer></script>
-    <script src="scripts/section-navigation.js?v=20261002-11" defer></script>
+    <script src="scripts/section-navigation.js?v=20261205-1" defer></script>
     <script src="scripts/lightbox.js" defer></script>
     <script src="scripts/portrait-flip.js" defer></script>
 
@@ -76,6 +76,8 @@
                                 <a href="#homelab">Current Homelab</a>
                                 <a href="#linux">Linux and Hardware</a>
                                 <a href="#bsd">BSD</a>
+                                <a href="#ssh_honeypot">SSH Honeypot</a>
+                                <a href="#internet_radio">Internet Radio Server</a>
                                 <a href="#adguard_dns">AdGuard DNS</a>
                                 <a href="#zabbix">Zabbix</a>
                                 <a href="#twingate">Twingate (Previous)</a>
@@ -391,6 +393,39 @@
                     <p>
                         I have not done much with BSD yet because of time limitations, but I am sure that I want to explore it further in the future.
                     </p>
+                </div>
+
+                <div class="d3" id="ssh_honeypot">
+                    <hr>
+                    <img src="images/python-logo.svg" alt="Python logo" class="project-logo">
+                    <h1>SSH Honeypot</h1>
+                    <hr>
+
+                    <p>
+                        I built a low-interaction SSH <a href="https://csrc.nist.gov/glossary/term/honeypot" target="_blank" rel="noopener">honeypot</a> in <a href="https://docs.python.org/3/" target="_blank" rel="noopener">Python</a> using <a href="https://docs.paramiko.org/en/stable/" target="_blank" rel="noopener">Paramiko</a> to learn about monitoring <a href="https://www.rfc-editor.org/rfc/rfc4251" target="_blank" rel="noopener">SSH</a> activity in a controlled environment. By default, it listens on localhost port 2222 and rejects authentication attempts without providing shell access or running commands.
+                    </p>
+
+                    <p>
+                        It records timestamps, source IP addresses, attempted usernames, and authentication methods, but does not log or retain submitted passwords. It is intended for use in an isolated lab and only on networks you are authorized to monitor.
+                    </p>
+
+                    <a class="gh-button" href="https://github.com/DandyTheWood/SSH-Honeypot" target="_blank" rel="noopener">View Project on GitHub</a>
+                </div>
+
+                <div class="d3" id="internet_radio">
+                    <hr>
+                    <h1>Linux Internet Radio Server</h1>
+                    <hr>
+
+                    <p>
+                        I created a <a href="https://www.gnu.org/software/bash/manual/bash.html" target="_blank" rel="noopener">Bash</a> installer that sets up a small internet radio player on a Raspberry Pi or other Linux system. It uses <a href="https://mpv.io/" target="_blank" rel="noopener">mpv</a> to play a chosen stream and configures a background service to start at boot and restart playback if it stops.
+                    </p>
+
+                    <p>
+                        The project supports several Linux distributions and service managers, including systemd, OpenRC, runit, and dinit. It also includes automated tests for the installer and its supported configurations.
+                    </p>
+
+                    <a class="gh-button" href="https://github.com/DandyTheWood/InternetRadioServer" target="_blank" rel="noopener">View Project on GitHub</a>
                 </div>
 
                 <div class="d3" id="adguard_dns">
@@ -923,7 +958,7 @@
         <footer>
             <p style="text-align: center;">
                 Created by Daniel Molda 2024<br>
-                Last updated on <span id="current-date">24.10.2026</span><br>
+                Last updated on <span id="current-date">05.12.2026</span><br>
                 Email: <a href="mailto:danielmolda1@gmail.com">danielmolda1@gmail.com</a><br>
                 View my CV <a href="zivotopis-dmolda.pdf" target="_blank" rel="noopener">here</a>
             </p>

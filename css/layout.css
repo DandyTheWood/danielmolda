@@ -459,6 +459,11 @@ main > #index.main[hidden] {
     margin: 1rem auto;
 }
 
+#ssh_honeypot .project-logo {
+    width: 240px;
+    margin: 0 auto 1rem;
+}
+
 .d3 .img_left,
 .d3 .img_right {
     width: 42%;

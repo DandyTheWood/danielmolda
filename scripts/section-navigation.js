@@ -231,6 +231,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const heading = project.querySelector(':scope > h1');
             const introduction = project.querySelector(':scope > p');
+            const logo = project.querySelector(':scope > .project-logo');
             if (!heading || !introduction) return;
 
             const content = document.createElement('div');
@@ -253,7 +254,7 @@ document.addEventListener('DOMContentLoaded', () => {
             button.append(arrow);
 
             Array.from(project.children).forEach(child => {
-                if (child !== heading) content.append(child);
+                if (child !== heading && child !== logo) content.append(child);
             });
 
             details.append(content);
