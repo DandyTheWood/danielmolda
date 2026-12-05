@@ -460,8 +460,13 @@ main > #index.main[hidden] {
 }
 
 #ssh_honeypot .project-logo {
-    width: 240px;
-    margin: 0 auto 1rem;
+    float: right;
+    width: 42%;
+    max-width: 420px;
+    min-width: 180px;
+    height: auto;
+    object-fit: contain;
+    margin: 15px;
 }
 
 .d3 .img_left,

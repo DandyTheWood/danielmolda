@@ -178,6 +178,13 @@
         margin: 12px 0;
     }
 
+    #ssh_honeypot .project-logo {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 12px 0;
+    }
+
     table {
         width: 100%;
         margin: 1rem auto;
