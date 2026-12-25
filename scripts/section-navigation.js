@@ -19,12 +19,8 @@ document.addEventListener('DOMContentLoaded', () => {
         : pathSegments;
     const basePath = `/${baseSegments.join('/')}`;
     const pageUrlForTarget = targetId => {
-        const parentSectionId = document.getElementById(targetId)
-            ?.closest('main > section.main')?.id || targetId;
-        const sectionPath = parentSectionId === 'index'
-            ? basePath
-            : `${basePath === '/' ? '' : basePath}/${encodeURIComponent(sectionPathSlugs[parentSectionId] || parentSectionId)}`;
-        return `${sectionPath || '/'}${window.location.search}`;
+        const sitePath = basePath === '/' ? '/' : `${basePath}/`;
+        return `${sitePath}${window.location.search}#${encodeURIComponent(targetId)}`;
     };
     internalLinks.forEach(link => {
         link.href = pageUrlForTarget(link.dataset.sectionTarget);
@@ -41,7 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function scrollProjectToTop(project) {
-        const heading = project.querySelector(':scope > h1');
+        const heading = project.querySelector(':scope > h2');
         const navigation = document.querySelector('nav');
         if (!heading) return;
 
@@ -73,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
         button.setAttribute('aria-expanded', String(expanded));
         button.setAttribute(
             'aria-label',
-            `${expanded ? 'Read less' : 'Read more'} about ${project.querySelector(':scope > h1').textContent.trim()}`
+            `${expanded ? 'Read less' : 'Read more'} about ${project.querySelector(':scope > h2').textContent.trim()}`
         );
 
         if (!expanded) scrollProjectToTop(project);
@@ -95,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function setGalleryExpanded(card, expanded) {
         const details = card?.querySelector('.gallery-details');
         const button = card?.querySelector('.gallery-read-more');
-        const heading = card?.querySelector(':scope > h2');
+        const heading = card?.querySelector(':scope > h3');
         if (!details || !button || !heading || card.classList.contains('is-expanded') === expanded) return;
 
         const currentHeight = details.getBoundingClientRect().height;
@@ -140,7 +136,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function initializeGalleryCards() {
         document.querySelectorAll('#photography .gallery-section').forEach((card, index) => {
-            const heading = card.querySelector(':scope > h2');
+            const heading = card.querySelector(':scope > h3');
             const details = card.querySelector(':scope > .gallery-details');
             if (!heading || !details) return;
 
@@ -229,7 +225,7 @@ document.addEventListener('DOMContentLoaded', () => {
         projects.forEach(project => {
             if (project.classList.contains('project-card')) return;
 
-            const heading = project.querySelector(':scope > h1');
+            const heading = project.querySelector(':scope > h2');
             const introduction = project.querySelector(':scope > p');
             const logo = project.querySelector(':scope > .project-logo');
             if (!heading || !introduction) return;

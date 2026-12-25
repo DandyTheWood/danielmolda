@@ -79,8 +79,17 @@
     gap: 2rem;
 }
 
+.lightbox-text {
+    margin: 0;
+    font-size: inherit;
+    font-weight: inherit;
+}
+
 .lightbox-prev,
 .lightbox-next {
+    appearance: none;
+    border: 0;
+    background: transparent;
     color: white;
     font-size: 40px;
     cursor: pointer;
@@ -110,4 +119,22 @@
     color: var(--accent-cyan);
     transform: scale(1.1);
     background-color: rgba(0,0,0,0.3);
+}
+
+.lightbox-close:focus-visible,
+.lightbox-prev:focus-visible,
+.lightbox-next:focus-visible {
+    outline: 2px solid var(--accent-cyan);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .lightbox,
+    .lightbox-image,
+    .lightbox-close,
+    .lightbox-prev,
+    .lightbox-next {
+        animation: none;
+        transition: none;
+    }
 }

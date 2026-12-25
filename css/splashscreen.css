@@ -519,3 +519,12 @@
 .banter-loader__box:nth-child(9) {
     animation: moveBox-9 4s infinite;
 }
+
+@media (prefers-reduced-motion: reduce) {
+    #loader-overlay,
+    #loader-overlay .banter-loader,
+    #loader-overlay .banter-loader__box {
+        animation: none;
+        transition: none;
+    }
+}

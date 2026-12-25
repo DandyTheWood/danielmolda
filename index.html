@@ -4,18 +4,28 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Daniel Molda</title>
+        <meta name="description" content="I'm Daniel Molda, a computer science student interested in Linux, networking, self-hosting, and photography. Explore my IT projects and photography.">
+        <link rel="canonical" href="https://danielmolda.isroot.in/">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Daniel Molda">
+        <meta property="og:title" content="Daniel Molda">
+        <meta property="og:description" content="I'm Daniel Molda, a computer science student interested in Linux, networking, self-hosting, and photography. Explore my IT projects and photography.">
+        <meta property="og:url" content="https://danielmolda.isroot.in/">
+        <meta property="og:image" content="https://danielmolda.isroot.in/images/my_photo/my_photo_serious.webp">
+        <meta property="og:image:alt" content="Portrait of Daniel Molda">
+        <meta name="twitter:card" content="summary_large_image">
 
         <!-- Styles -->
         <link rel="stylesheet" href="css/variables.css">
-        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/base.css?v=20261225-2">
         <link rel="stylesheet" href="css/animations.css?v=20261001-2">
-        <link rel="stylesheet" href="css/splashscreen.css?v=20261002-2">
+        <link rel="stylesheet" href="css/splashscreen.css?v=20261225-2">
         <link rel="stylesheet" href="css/navigation.css?v=20261002-4">
         <link rel="stylesheet" href="css/typography.css">
-        <link rel="stylesheet" href="css/layout.css?v=20261205-3">
-        <link rel="stylesheet" href="css/components.css?v=20261002-13">
+        <link rel="stylesheet" href="css/layout.css?v=20261225-2">
+        <link rel="stylesheet" href="css/components.css?v=20261225-4">
         <link rel="stylesheet" href="css/gallery.css?v=20261002-1">
-        <link rel="stylesheet" href="css/lightbox.css?v=20261002-1">
+        <link rel="stylesheet" href="css/lightbox.css?v=20261225-2">
         <link rel="stylesheet" href="css/responsive.css?v=20261205-2">
 
         <!-- Fonts & Icons -->
@@ -32,8 +42,8 @@
     <script src="scripts/loader.js?v=20261002-4" defer></script>
     <script src="scripts/image-lazy.js" defer></script>
     <script src="scripts/menu.js" defer></script>
-    <script src="scripts/section-navigation.js?v=20261205-1" defer></script>
-    <script src="scripts/lightbox.js" defer></script>
+    <script src="scripts/section-navigation.js?v=20261225-2" defer></script>
+    <script src="scripts/lightbox.js?v=20261225-2" defer></script>
     <script src="scripts/portrait-flip.js" defer></script>
 
     <body>
@@ -121,7 +131,7 @@
                 </div>
                 
                 <div class="welcome">
-                    <h2 id="welcome_animation">Welcome to my personal website</h2>
+                    <h1 id="welcome_animation">Welcome to my personal website</h1>
 
                     <!-- Social icons -->
                     <ul class="socials">
@@ -181,10 +191,10 @@
 
             <section class="main" id="aboutme">
                 <div class="d3">
-                    <h1>About Me</h1>
+                    <h2>About Me</h2>
                     <hr>
 
-                    <p>My name is Daniel Molda. I am a 20-year-old graduate of Information and Network Technologies from the <a href="https://www.sosha.sk/" target="_blank" rel="noopener">Secondary Vocational School in Handlová</a>.</p>
+                    <p>My name is Daniel Molda. I graduated in Information and Network Technologies from the <a href="https://www.sosha.sk/" target="_blank" rel="noopener">Secondary Vocational School in Handlová</a>.</p>
 
                     <p>I am mainly interested in Linux, computer networking, and server administration. I also enjoy programming and learning about new technologies.</p>
 
@@ -194,7 +204,7 @@
 
                     <a class="gh-button" href="zivotopis-dmolda.pdf" target="_blank" rel="noopener">View My CV</a>
 
-                    <h2>Expertise</h2>
+                    <h3>Expertise</h3>
                     <hr>
 
                     <table>
@@ -245,14 +255,14 @@
             <section class="main" id="it_stuff">
                 <div class="d3" id="homelab">
                     <hr>
-                    <h1>My Current Homelab</h1>
+                    <h2>My Current Homelab</h2>
                     <hr>
 
                     <p>
-                        In October 2026 I redesigned my homelab. I reinstalled the HP M01-F1003nc, which used to run <a href="#proxmox">Proxmox</a>, with <a href="https://fedoraproject.org/workstation/" target="_blank" rel="noopener">Fedora Workstation</a>. Instead of a hypervisor with many virtual machines, it is now a single server that runs everything as <a href="https://podman.io/" target="_blank" rel="noopener">Podman</a> containers (rootful) plus a few host services. The machine has an Intel Core i5-10400F, 8 GB of RAM, 512 GB SSD and NVIDIA GeForce GTX 1650 SUPER.
+                        In October 2026 I redesigned my homelab. I reinstalled the HP M01-F1003nc, which used to run <a href="#proxmox">Proxmox</a>, with <a href="https://fedoraproject.org/workstation/" target="_blank" rel="noopener">Fedora 44 Workstation</a>. Instead of a hypervisor with many virtual machines, it is now a single server that runs most applications as <a href="https://podman.io/" target="_blank" rel="noopener">Podman</a> containers (rootful) plus a few host services. The machine has an Intel Core i5-10400F, 8 GB of RAM, a 512 GB SSD and an NVIDIA GeForce GTX 1650 SUPER.
                     </p>
 
-                    <h2>How It Works</h2>
+                    <h3>How It Works</h3>
 
                     <p>
                         <a href="#adguard_dns">AdGuard Home</a> provides DNS for my whole network and rewrites every <code>.lan</code> name to the server. <a href="https://nginxproxymanager.com/" target="_blank" rel="noopener">Nginx Proxy Manager</a> receives those requests on port 80 and forwards them to the right service, so I can open <code>home.lan</code> or <code>openwebui.lan</code> instead of remembering IP addresses and ports. <a href="https://gethomepage.dev/" target="_blank" rel="noopener">Homepage</a> is the dashboard that links to everything.
@@ -283,6 +293,18 @@
                                 <td>Self-hosted local AI chat with small language models</td>
                             </tr>
                             <tr>
+                                <td>Nextcloud</td>
+                                <td>Private file storage and sync, with a separate MariaDB container</td>
+                            </tr>
+                            <tr>
+                                <td>JupyterHub</td>
+                                <td>Shared Jupyter environment with access to the Podman socket</td>
+                            </tr>
+                            <tr>
+                                <td>wg-easy</td>
+                                <td>WireGuard VPN administration and client management</td>
+                            </tr>
+                            <tr>
                                 <td>Glances</td>
                                 <td>Live CPU, memory, network and disk monitoring</td>
                             </tr>
@@ -290,28 +312,41 @@
                                 <td>Cockpit</td>
                                 <td>Web interface for administering the Fedora host</td>
                             </tr>
+                            <tr>
+                                <td>Hermes agent</td>
+                                <td>Host-based Discord chat agent running as the <code>daniel</code> user</td>
+                            </tr>
+                            <tr>
+                                <td>Watchdog</td>
+                                <td>Scheduled system health, DNS and critical-event checks</td>
+                            </tr>
                         </tbody>
                     </table>
 
-                    <h2>What I Have Done</h2>
+                    <h3>What I Have Done</h3>
 
                     <p>
                         The most interesting problem was running AdGuard Home as a <a href="https://docs.podman.io/en/latest/markdown/podman-network-create.1.html" target="_blank" rel="noopener">macvlan</a> container with its own LAN IP. By design, the host and the other containers cannot talk to a macvlan container, so I created a small macvlan interface on the host with a route to AdGuard. That fixed it and it survives reboots.
                     </p>
 
                     <p>
-                        I've also set up DHCP reservations and fixed addresses for the key devices, and made the containers start automatically after a reboot. I tried but removed Apache Guacamole to free about 180 MB of RAM, and checked the memory use of the desktop and containers to find what to trim on an 8 GB machine.
+                        I've also set up DHCP reservations and fixed addresses for the key devices, and made the containers start automatically after a reboot. Nextcloud uses a separate MariaDB container, JupyterHub has access to the Podman socket for container-based work, and CORS has been configured for Open WebUI. I tried but removed Apache Guacamole to free about 180 MB of RAM, and checked the memory use of the desktop and containers to find what to trim on an 8 GB machine.
                     </p>
 
-                    <h2>What Is Next</h2>
+                    <p>
+                        I have also verified local backups of the AdGuard configuration and Open WebUI data on the server. The current backup copies are not independent of the server disk, so restoring to separate storage remains important.
+                    </p>
+
+                    <h3>What Is Next</h3>
 
                     <p>
-                        I plan to add a weekly automatic update job, try a few more self-hosted services and use the server for security practice again, like I did on Proxmox. I also want to try alternatives to Twingate. </p>
+                        I plan to add HTTPS for the <code>.lan</code> names, add a weekly automatic update job and try a few more self-hosted services. I still need to test the Open WebUI CORS change, finish the JupyterHub <code>template_paths</code> configuration and enable GPU support in Jupyter. I also want to improve backup redundancy and use the server for security practice again, like I did on Proxmox.
+                    </p>
                 </div>
 
                 <div class="d3" id="linux">
                     <hr>
-                    <h1>My Linux and Hardware Journey</h1>
+                    <h2>My Linux and Hardware Journey</h2>
                     <hr>
 
                     <img src="images/thinkpad_deb.jpg" alt="Lenovo ThinkPad running Debian" class="img_right">
@@ -336,7 +371,7 @@
                         I plan to upgrade the RAM in both laptops and replace the fan in the Toshiba because it is starting to wear out. I enjoy working on my laptops because it gives me an opportunity to learn more about computer hardware and experiment with different Linux distributions.
                     </p>
 
-                    <h2>My Laptops and Linux Distributions</h2>
+                    <h3>My Laptops and Linux Distributions</h3>
 
                     <table>
                         <thead>
@@ -379,7 +414,7 @@
 
                 <div class="d3" id="bsd">
                     <hr>
-                    <h1>BSD</h1>
+                    <h2>BSD</h2>
                     <hr>
 
                     <p>
@@ -397,7 +432,7 @@
 
                 <div class="d3" id="ssh_honeypot">
                     <hr>
-                    <h1>SSH Honeypot</h1>
+                    <h2>SSH Honeypot</h2>
                     <hr>
 
                     <p>
@@ -414,7 +449,7 @@
 
                 <div class="d3" id="internet_radio">
                     <hr>
-                    <h1>Linux Internet Radio Server</h1>
+                    <h2>Linux Internet Radio Server</h2>
                     <hr>
 
                     <p>
@@ -430,7 +465,7 @@
 
                 <div class="d3" id="adguard_dns">
                     <hr>
-                    <h1>Self-Hosted DNS Server</h1>
+                    <h2>Self-Hosted DNS Server</h2>
                     <hr>
 
                     <img src="https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/doc/adguard_home_darkmode.svg" class="img_right" alt="AdGuard logo" style="border: none;">
@@ -456,7 +491,7 @@
 
                 <div class="d3" id="zabbix">
                     <hr>
-                    <h1>Network Monitoring with Zabbix</h1>
+                    <h2>Network Monitoring with Zabbix</h2>
 
                     <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Zabbix_logo.png" style="width: 55%; height: 55%;" alt="Zabbix logo">
 
@@ -482,7 +517,7 @@
                     </a>
                     <hr>
 
-                    <h1>Secure Tunnel to My Local Network (Previous Setup)</h1>
+                    <h2>Secure Tunnel to My Local Network (Previous Setup)</h2>
 
                     <img src="images/twingate.png" class="img_left" alt="Twingate homepage">
 
@@ -521,7 +556,7 @@
 
                 <div class="d3" id="proxmox">
                     <hr>
-                    <h1>Proxmox Homelab (Previous Setup)</h1>
+                    <h2>Proxmox Homelab (Previous Setup)</h2>
 
                     <a href="https://www.proxmox.com/en/products/proxmox-virtual-environment/overview" target="_blank" rel="noopener">
                         <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnewsletter.proxmox.com%2Fuploads%2FProxmox-logo-white-orange-800_1.png&f=1&nofb=1&ipt=bc5f8482b56941cd3f5d90875fd3ed955ef677d16ddc2ff762973762dc8b9144" style="width: 90%; height: 90%;" alt="Proxmox logo">
@@ -540,7 +575,7 @@
 
                 <div class="d3" id="atari">
                     <hr>
-                    <h1>Atari 130XE and the BASIC Programming Language</h1>
+                    <h2>Atari 130XE and the BASIC Programming Language</h2>
                     <hr>
 
                     <img src="images/atari.png" class="img_right" alt="Atari 130XE" style="border: none;">
@@ -549,7 +584,10 @@
                         I recently got an old <a href="https://en.wikipedia.org/wiki/Atari_8-bit_computers#XE_series" target="_blank" rel="noopener">Atari 130XE</a> from my dad's uncle, along with several game tapes, a tape recorder, and two joysticks. I have not played any of the games yet because I could not get them to run. The tape recorder probably needs to have its playback head cleaned.
                     </p>
 
-                    <img src="images/atari_code.gif" class="img_left" alt="Me programming on the Atari">
+                    <picture>
+                        <source srcset="images/atari_code.webp" type="image/webp">
+                        <img src="images/atari_code.gif" class="img_left" alt="Me programming on the Atari" width="480" height="270" loading="lazy">
+                    </picture>
 
                     <p>
                         I was still excited to try programming on the computer. In just half an hour, I wrote my own <a href="https://en.wikipedia.org/wiki/BASIC" target="_blank" rel="noopener">BASIC</a> program that displays my name inside a flashing box.
@@ -562,7 +600,7 @@
 
                 <div class="d3" id="tails">
                     <hr>
-                    <h1>Exploring Tails OS</h1>
+                    <h2>Exploring Tails OS</h2>
 
                     <a href="https://tails.net/" target="_blank" rel="noopener">
                         <img src="https://tails.net/lib/logo.svg" alt="Tails OS logo">
@@ -597,7 +635,7 @@
 
                 <div class="d3" id="web_server">
                     <hr>
-                    <h1>Linux Web Server</h1>
+                    <h2>Linux Web Server</h2>
                     <hr>
 
                     <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.zimaboard.com%2Fimg%2Fproduct_1.png&f=1&nofb=1&ipt=d31e6766d7fa2e5db31faf4afead993eb6da358e1cd4acf71cde33d59cdc3d2b" style="float: right; margin: 15px; width: 40%; height: 40%;" alt="ZimaBoard">
@@ -624,11 +662,11 @@
 
             <section class="main" id="photography">
                 <div class="d3">
-                    <h1>Photography Gallery</h1>
+                    <h2>Photography Gallery</h2>
                     <hr>
 
                     <div class="gallery-section" id="portraits">
-                        <h2>Portraits</h2>
+                        <h3>Portraits</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
                                 <a href="images/Gallery/big/abstract_girl_portrait_1.jpg" class="gallery-link">
@@ -706,7 +744,7 @@
                     </div>
 
                     <div class="gallery-section" id="dover">
-                        <h2>Dover</h2>
+                        <h3>Dover</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
                                 <a href="images/Gallery/big/dover_car.jpg" class="gallery-link">
@@ -764,7 +802,7 @@
                     </div>
 
                     <div class="gallery-section" id="scotland">
-                        <h2>Scotland</h2>
+                        <h3>Scotland</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
                                 <a href="images/Gallery/big/scotland_oil_tower.jpg" class="gallery-link">
@@ -792,7 +830,7 @@
                     </div>
 
                     <div class="gallery-section" id="croatia">
-                        <h2>Croatia</h2>
+                        <h3>Croatia</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
                                 <a href="images/Gallery/big/croatia_house.jpg" class="gallery-link">
@@ -830,7 +868,7 @@
                     </div>
 
                     <div class="gallery-section" id="trnava">
-                        <h2>Trnava</h2>
+                        <h3>Trnava</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
                                 <a href="images/Gallery/big/trnava_train_station.jpg" class="gallery-link">
@@ -863,7 +901,7 @@
                     </div>
 
                     <div class="gallery-section" id="products">
-                        <h2>Product Photography</h2>
+                        <h3>Product Photography</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
                                 <a href="images/Gallery/big/iphone_smoke.jpg" class="gallery-link">
@@ -881,7 +919,7 @@
                     </div>
 
                     <div class="gallery-section" id="other">
-                        <h2>Other</h2>
+                        <h3>Other</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
                                 <a href="images/Gallery/big/handlova_railway.jpg" class="gallery-link">
@@ -941,24 +979,24 @@
         </main>
 
         <!-- Lightbox modal for gallery images -->
-        <div id="lightbox" class="lightbox">
-            <button class="lightbox-close" aria-label="Close">&times;</button>
+        <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-text">
+            <button class="lightbox-close" type="button" aria-label="Close image viewer">&times;</button>
 
             <div class="lightbox-container">
-                <img class="lightbox-image" src="" alt="Gallery Image">
+                <img class="lightbox-image" alt="">
             </div>
 
-            <h2 class="lightbox-title">
-                <span class="lightbox-prev">&#10094;</span>
-                <span class="lightbox-text"></span>
-                <span class="lightbox-next">&#10095;</span>
-            </h2>
+            <div class="lightbox-title">
+                <button class="lightbox-prev" type="button" aria-label="Previous image"><span aria-hidden="true">&#10094;</span></button>
+                <h2 class="lightbox-text" id="lightbox-text" aria-live="polite"></h2>
+                <button class="lightbox-next" type="button" aria-label="Next image"><span aria-hidden="true">&#10095;</span></button>
+            </div>
         </div>
 
         <footer>
             <p style="text-align: center;">
                 Created by Daniel Molda 2024<br>
-                Last updated on <span id="current-date">05.12.2026</span><br>
+                Last updated on <span id="current-date">25.12.2026</span><br>
                 Email: <a href="mailto:danielmolda1@gmail.com">danielmolda1@gmail.com</a><br>
                 View my CV <a href="zivotopis-dmolda.pdf" target="_blank" rel="noopener">here</a>
             </p>
