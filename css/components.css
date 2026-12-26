@@ -13,16 +13,19 @@
     background-clip: text;
     -webkit-text-fill-color: transparent;
     color: transparent;
-    will-change: background-position, filter;
-    animation: link-gradient-slide var(--link-grad-speed) linear infinite;
     transition: filter 200ms ease, opacity 200ms ease;
 }
 
 .d3 a:hover,
-.d3 a:focus {
+.d3 a:focus-visible {
+    animation: link-gradient-slide var(--link-grad-speed) linear infinite;
     filter: brightness(1.1);
-    outline: none;
     text-decoration: underline;
+}
+
+.d3 a:focus-visible {
+    outline: 2px solid var(--accent-cyan);
+    outline-offset: 3px;
 }
 
 .d3 a:visited {
@@ -39,13 +42,17 @@
     justify-content: center;
     align-items: center;
     margin: 50px 0;
-    list-style: none; /* remove default list bullets */
-    padding: 0; /* remove default UL padding */
 }
 
 .socials .icon-content {
     margin: 0 10px;
     position: relative;
+}
+
+@media (max-width: 360px) {
+    .socials .icon-content {
+        margin: 0 8px;
+    }
 }
 
 .socials .icon-content .tooltip {
@@ -197,7 +204,6 @@
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
-    animation: link-gradient-slide var(--link-grad-speed) linear infinite;
     transition: filter 160ms ease, box-shadow 160ms ease;
 }
 
@@ -207,14 +213,24 @@
 }
 
 .gh-button:hover,
-.gh-button:focus {
+.gh-button:focus-visible {
+    animation: link-gradient-slide var(--link-grad-speed) linear infinite;
     filter: brightness(1.08);
-    outline: none;
 }
 
 .gh-button:focus-visible {
     outline: 2px solid var(--accent-cyan);
     outline-offset: 4px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .d3 a:hover,
+    .d3 a:focus-visible,
+    .gh-button:hover,
+    .gh-button:focus-visible {
+        animation: none;
+    }
 }
 
 .gh-button.glow {
@@ -223,6 +239,7 @@
                  0 0 32px rgba(255,60,60,0.08);
 }
 
+/* Homepage continuation link */
 .home-continue-entry {
     display: flex;
     justify-content: center;

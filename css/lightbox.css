@@ -1,3 +1,4 @@
+/* Lightbox overlay */
 .lightbox {
     display: none;
     position: fixed;
@@ -20,6 +21,7 @@
     opacity: 1;
 }
 
+/* Close control */
 .lightbox-close {
     position: absolute;
     top: 30px;
@@ -46,6 +48,7 @@
     color: var(--accent-cyan);
 }
 
+/* Image and caption */
 .lightbox-container {
     display: flex;
     align-items: center;
@@ -85,6 +88,7 @@
     font-weight: inherit;
 }
 
+/* Image navigation controls */
 .lightbox-prev,
 .lightbox-next {
     appearance: none;
@@ -128,6 +132,7 @@
     outline-offset: 4px;
 }
 
+/* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
     .lightbox,
     .lightbox-image,

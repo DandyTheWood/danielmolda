@@ -19,14 +19,14 @@
         <link rel="stylesheet" href="css/variables.css">
         <link rel="stylesheet" href="css/base.css?v=20261225-2">
         <link rel="stylesheet" href="css/animations.css?v=20261001-2">
-        <link rel="stylesheet" href="css/splashscreen.css?v=20261225-2">
-        <link rel="stylesheet" href="css/navigation.css?v=20261002-4">
-        <link rel="stylesheet" href="css/typography.css">
-        <link rel="stylesheet" href="css/layout.css?v=20261225-2">
-        <link rel="stylesheet" href="css/components.css?v=20261225-4">
+        <link rel="stylesheet" href="css/splashscreen.css?v=20261226-1">
+        <link rel="stylesheet" href="css/navigation.css?v=20261226-1">
+        <link rel="stylesheet" href="css/typography.css?v=20261226-1">
+        <link rel="stylesheet" href="css/layout.css?v=20261226-3">
+        <link rel="stylesheet" href="css/components.css?v=20261226-3">
         <link rel="stylesheet" href="css/gallery.css?v=20261002-1">
         <link rel="stylesheet" href="css/lightbox.css?v=20261225-2">
-        <link rel="stylesheet" href="css/responsive.css?v=20261205-2">
+        <link rel="stylesheet" href="css/responsive.css?v=20261226-2">
 
         <!-- Fonts & Icons -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,12 +39,12 @@
     </head>
 
     <!-- Scripts -->
-    <script src="scripts/loader.js?v=20261002-4" defer></script>
+    <script src="scripts/loader.js?v=20261226-1" defer></script>
     <script src="scripts/image-lazy.js" defer></script>
-    <script src="scripts/menu.js" defer></script>
-    <script src="scripts/section-navigation.js?v=20261225-2" defer></script>
+    <script src="scripts/menu.js?v=20261226-1" defer></script>
+    <script src="scripts/section-navigation.js?v=20261226-1" defer></script>
     <script src="scripts/lightbox.js?v=20261225-2" defer></script>
-    <script src="scripts/portrait-flip.js" defer></script>
+    <script src="scripts/portrait-flip.js?v=20261226-1" defer></script>
 
     <body>
         <div id="loader-overlay">
@@ -124,7 +124,7 @@
                         <button id="image_animation" class="portrait-flip" type="button" aria-label="Show funny photo" aria-pressed="false">
                             <span class="portrait-flip-inner">
                                 <img class="portrait-flip-face portrait-flip-face--front" src="images/my_photo/my_photo_serious.webp" alt="Serious portrait of Daniel Molda" loading="eager" fetchpriority="high" decoding="async">
-                                <img class="portrait-flip-face portrait-flip-face--back" src="images/my_photo/my_photo_fun.webp" alt="Funny portrait of Daniel Molda" loading="eager" fetchpriority="high" decoding="async" aria-hidden="true">
+                                <img class="portrait-flip-face portrait-flip-face--back" data-src="images/my_photo/my_photo_fun.webp" alt="Funny portrait of Daniel Molda" decoding="async" aria-hidden="true">
                             </span>
                         </button>
                     </div>
@@ -349,7 +349,7 @@
                     <h2>My Linux and Hardware Journey</h2>
                     <hr>
 
-                    <img src="images/thinkpad_deb.jpg" alt="Lenovo ThinkPad running Debian" class="img_right">
+                    <img src="images/thinkpad_deb.jpg" alt="Lenovo ThinkPad running Debian" class="img_right" loading="lazy" decoding="async">
 
                     <p>
                         My experience with Linux is quite broad. I have worked with <a href="https://www.debian.org/" target="_blank" rel="noopener">Debian</a>-based distributions such as <a href="https://ubuntu.com/" target="_blank" rel="noopener">Ubuntu</a>, both desktop and server editions, and <a href="https://linuxmint.com/" target="_blank" rel="noopener">Linux Mint</a>, as well as <a href="https://archlinux.org/" target="_blank" rel="noopener">Arch Linux</a>.
@@ -436,7 +436,7 @@
                     <hr>
 
                     <p>
-                        <img src="images/python-logo.svg" alt="Python logo" class="img_right project-logo" style="border: none;">
+                        <img src="images/python-logo.svg" alt="Python logo" class="img_right project-logo" style="border: none;" loading="lazy" decoding="async">
                         I built a low-interaction SSH <a href="https://csrc.nist.gov/glossary/term/honeypot" target="_blank" rel="noopener">honeypot</a> in <a href="https://docs.python.org/3/" target="_blank" rel="noopener">Python</a> using <a href="https://docs.paramiko.org/en/stable/" target="_blank" rel="noopener">Paramiko</a> to learn about monitoring <a href="https://www.rfc-editor.org/rfc/rfc4251" target="_blank" rel="noopener">SSH</a> activity in a controlled environment. By default, it listens on localhost port 2222 and rejects authentication attempts without providing shell access or running commands.
                     </p>
 
@@ -468,13 +468,13 @@
                     <h2>Self-Hosted DNS Server</h2>
                     <hr>
 
-                    <img src="https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/doc/adguard_home_darkmode.svg" class="img_right" alt="AdGuard logo" style="border: none;">
+                    <img src="https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/doc/adguard_home_darkmode.svg" class="img_right" alt="AdGuard logo" style="border: none;" loading="lazy" decoding="async">
 
                     <p>
                         I self-host <a href="https://adguard.com/en/adguard-home/overview.html" target="_blank" rel="noopener">AdGuard Home</a> to block advertisements and protect my devices from online threats. It filters malicious domains, improves privacy, and helps keep my entire network safer without relying on third-party DNS services.
                     </p>
 
-                    <img src="images/adguard_blaocklist.png" class="img_left" alt="My AdGuard blocklist">
+                    <img src="images/adguard_blaocklist.png" class="img_left" alt="My AdGuard blocklist" loading="lazy" decoding="async">
 
                     <p>
                         I chose <a href="https://adguard.com/en/adguard-home/overview.html" target="_blank" rel="noopener">AdGuard Home</a> because it provides a clean and intuitive web interface that makes configuration and management straightforward. Its simplicity was an important factor because I wanted a reliable <a href="https://en.wikipedia.org/wiki/Domain_Name_System" target="_blank" rel="noopener">DNS</a> solution without unnecessary complexity.
@@ -493,7 +493,7 @@
                     <hr>
                     <h2>Network Monitoring with Zabbix</h2>
 
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Zabbix_logo.png" style="width: 55%; height: 55%;" alt="Zabbix logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Zabbix_logo.png" style="width: 55%; height: 55%;" alt="Zabbix logo" loading="lazy" decoding="async">
 
                     <hr>
 
@@ -513,13 +513,13 @@
                 <div class="d3" id="twingate">
                     <hr>
                     <a href="https://www.twingate.com/" class="twingate-logo-link" target="_blank" rel="noopener">
-                        <img src="https://storage.googleapis.com/afs-prod/media/5ab8d13687ffa4f650a97a7ffc4ffb7c/1713.jpeg" class="twingate-logo" alt="Twingate logo">
+                        <img src="https://storage.googleapis.com/afs-prod/media/5ab8d13687ffa4f650a97a7ffc4ffb7c/1713.jpeg" class="twingate-logo" alt="Twingate logo" loading="lazy" decoding="async">
                     </a>
                     <hr>
 
                     <h2>Secure Tunnel to My Local Network (Previous Setup)</h2>
 
-                    <img src="images/twingate.png" class="img_left" alt="Twingate homepage">
+                    <img src="images/twingate.png" class="img_left" alt="Twingate homepage" loading="lazy" decoding="async">
 
                     <p>
                         <a href="https://www.twingate.com/" target="_blank" rel="noopener">Twingate</a> is a modern and secure remote access solution that provides an alternative to traditional <a href="https://en.wikipedia.org/wiki/Virtual_private_network" target="_blank" rel="noopener">VPNs</a>. It allows users to securely connect to private resources such as internal servers, applications, and databases without exposing the entire network.
@@ -529,13 +529,13 @@
                         Twingate uses a <a href="https://en.wikipedia.org/wiki/Zero_trust_security_model" target="_blank" rel="noopener">zero-trust</a> approach, meaning that each user or device receives access only to the resources they actually need.
                     </p>
 
-                    <img src="images/twingate_groups.png" class="img_right" alt="Twingate groups">
+                    <img src="images/twingate_groups.png" class="img_right" alt="Twingate groups" loading="lazy" decoding="async">
 
                     <p>
                         To enable secure remote access with Twingate, I set up a dedicated virtual machine on my previous <a href="#proxmox">Proxmox</a> server. The VM ran a <a href="https://www.docker.com/" target="_blank" rel="noopener">Docker</a> container with the Twingate Connector, which acts as a secure gateway between Twingate and my private network.
                     </p>
 
-                    <img src="images/twingate_network.png" class="img_left" alt="Twingate devices">
+                    <img src="images/twingate_network.png" class="img_left" alt="Twingate devices" loading="lazy" decoding="async">
 
                     <p>
                         After creating the VM, I installed Docker and deployed the Twingate Connector using the configuration provided in the Twingate administration panel. The setup was simple and efficient. I registered the Connector with my Twingate network, copied the automatically generated Docker run command, and launched the container.
@@ -559,7 +559,7 @@
                     <h2>Proxmox Homelab (Previous Setup)</h2>
 
                     <a href="https://www.proxmox.com/en/products/proxmox-virtual-environment/overview" target="_blank" rel="noopener">
-                        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnewsletter.proxmox.com%2Fuploads%2FProxmox-logo-white-orange-800_1.png&f=1&nofb=1&ipt=bc5f8482b56941cd3f5d90875fd3ed955ef677d16ddc2ff762973762dc8b9144" style="width: 90%; height: 90%;" alt="Proxmox logo">
+                        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnewsletter.proxmox.com%2Fuploads%2FProxmox-logo-white-orange-800_1.png&f=1&nofb=1&ipt=bc5f8482b56941cd3f5d90875fd3ed955ef677d16ddc2ff762973762dc8b9144" style="width: 90%; height: 90%;" alt="Proxmox logo" loading="lazy" decoding="async">
                     </a>
 
                     <hr>
@@ -578,7 +578,7 @@
                     <h2>Atari 130XE and the BASIC Programming Language</h2>
                     <hr>
 
-                    <img src="images/atari.png" class="img_right" alt="Atari 130XE" style="border: none;">
+                    <img src="images/atari.png" class="img_right" alt="Atari 130XE" style="border: none;" loading="lazy" decoding="async">
 
                     <p>
                         I recently got an old <a href="https://en.wikipedia.org/wiki/Atari_8-bit_computers#XE_series" target="_blank" rel="noopener">Atari 130XE</a> from my dad's uncle, along with several game tapes, a tape recorder, and two joysticks. I have not played any of the games yet because I could not get them to run. The tape recorder probably needs to have its playback head cleaned.
@@ -586,7 +586,7 @@
 
                     <picture>
                         <source srcset="images/atari_code.webp" type="image/webp">
-                        <img src="images/atari_code.gif" class="img_left" alt="Me programming on the Atari" width="480" height="270" loading="lazy">
+                        <img src="images/atari_code.gif" class="img_left" alt="Me programming on the Atari" width="480" height="270" loading="lazy" decoding="async">
                     </picture>
 
                     <p>
@@ -603,7 +603,7 @@
                     <h2>Exploring Tails OS</h2>
 
                     <a href="https://tails.net/" target="_blank" rel="noopener">
-                        <img src="https://tails.net/lib/logo.svg" alt="Tails OS logo">
+                        <img src="https://tails.net/lib/logo.svg" alt="Tails OS logo" loading="lazy" decoding="async">
                     </a>
 
                     <hr>
@@ -638,7 +638,7 @@
                     <h2>Linux Web Server</h2>
                     <hr>
 
-                    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.zimaboard.com%2Fimg%2Fproduct_1.png&f=1&nofb=1&ipt=d31e6766d7fa2e5db31faf4afead993eb6da358e1cd4acf71cde33d59cdc3d2b" style="float: right; margin: 15px; width: 40%; height: 40%;" alt="ZimaBoard">
+                    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.zimaboard.com%2Fimg%2Fproduct_1.png&f=1&nofb=1&ipt=d31e6766d7fa2e5db31faf4afead993eb6da358e1cd4acf71cde33d59cdc3d2b" style="float: right; margin: 15px; width: 40%; height: 40%;" alt="ZimaBoard" loading="lazy" decoding="async">
 
                     <p>
                         This project was part of my maturita exam. It focused on installing and configuring a Linux server for hosting a website. I used a <a href="https://www.zimaboard.com/application/home_server" target="_blank" rel="noopener">ZimaBoard</a>, a compact single-board computer designed for various server and home-lab applications.
@@ -669,72 +669,72 @@
                         <h3>Portraits</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
-                                <a href="images/Gallery/big/abstract_girl_portrait_1.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/abstract_girl_portrait_1.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/abstract_girl_portrait_1.jpg" alt="Abstract Girl Portrait 1" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/abstract_girl_portrait_2.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/abstract_girl_portrait_2.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/abstract_girl_portrait_2.jpg" alt="Abstract Girl Portrait 2" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/abstract_girl_portrait_3.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/abstract_girl_portrait_3.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/abstract_girl_portrait_3.jpg" alt="Abstract Girl Portrait 3" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/abstract_girl_portrait_4.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/abstract_girl_portrait_4.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/abstract_girl_portrait_4.jpg" alt="Abstract Girl Portrait 4" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/abstract_man_portrait_1.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/abstract_man_portrait_1.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/abstract_man_portrait_1.jpg" alt="Abstract Man Portrait" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/man_portrait_1.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/man_portrait_1.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/man_portrait_1.jpg" alt="Man Portrait 1" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/man_portrait_2.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/man_portrait_2.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/man_portrait_2.jpg" alt="Man Portrait 2" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/girl_rainy_day_4.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/girl_rainy_day_4.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/girl_rainy_day_4.jpg" alt="Girl in the Rain 1" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/girl_rainy_day_3.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/girl_rainy_day_3.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/girl_rainy_day_3.jpg" alt="Girl in the Rain 2" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/girl_rainy_day_1.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/girl_rainy_day_1.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/girl_rainy_day_1.jpg" alt="Girl in the Rain 3" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/girl_rainy_day_2.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/girl_rainy_day_2.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/girl_rainy_day_2.jpg" alt="Girl in the Rain 4" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/autumn_portrait_1.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/autumn_portrait_1.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/autumn_portrait_1.jpg" alt="Autumn Portrait 1" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/autumn_portrait_2.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/autumn_portrait_2.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/autumn_portrait_2.jpg" alt="Autumn Portrait 2" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/autumn_portrait_3.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/autumn_portrait_3.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/autumn_portrait_3.jpg" alt="Autumn Portrait 3" loading="lazy">
                                     </div>
@@ -747,52 +747,52 @@
                         <h3>Dover</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
-                                <a href="images/Gallery/big/dover_car.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/dover_car.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/dover_car.jpg" alt="Car in Dover" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/dover_house.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/dover_house.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/dover_house.jpg" alt="House in Dover" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/dover_port.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/dover_port.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/dover_port.jpg" alt="Dover Port" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/dover_white_cliffs_1.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/dover_white_cliffs_1.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/dover_white_cliffs_1.jpg" alt="White Cliffs of Dover 1" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/dover_white_cliffs_2.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/dover_white_cliffs_2.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/dover_white_cliffs_2.jpg" alt="White Cliffs of Dover 2" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/dover_white_cliffs_3.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/dover_white_cliffs_3.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/dover_white_cliffs_3.jpg" alt="White Cliffs of Dover 3" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/dover_white_cliffs_4.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/dover_white_cliffs_4.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/dover_white_cliffs_4.jpg" alt="White Cliffs of Dover 4" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/dover_white_cliffs_5.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/dover_white_cliffs_5.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/dover_white_cliffs_5.jpg" alt="White Cliffs of Dover 5" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/dover_white_cliffs_lighthouse.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/dover_white_cliffs_lighthouse.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/dover_white_cliffs_lighthouse.jpg" alt="Lighthouse - White Cliffs of Dover" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/dover_white_cliffs_seagulls.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/dover_white_cliffs_seagulls.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/dover_white_cliffs_seagulls.jpg" alt="Seagulls - White Cliffs of Dover" loading="lazy">
                                     </div>
@@ -805,22 +805,22 @@
                         <h3>Scotland</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
-                                <a href="images/Gallery/big/scotland_oil_tower.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/scotland_oil_tower.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/scotland_oil_tower.jpg" alt="Scotland Oil Tower" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/scotland_sea_women.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/scotland_sea_women.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/scotland_sea_women.jpg" alt="Women by the Sea in Scotland" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/scotland_stairs.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/scotland_stairs.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/scotland_stairs.jpg" alt="Scotland Stairs" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/scotland_street.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/scotland_street.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/scotland_street.jpg" alt="Scotland Street" loading="lazy">
                                     </div>
@@ -833,32 +833,32 @@
                         <h3>Croatia</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
-                                <a href="images/Gallery/big/croatia_house.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/croatia_house.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/croatia_house.jpg" alt="Croatia House" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/croatia_port_ship.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/croatia_port_ship.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/croatia_port_ship.jpg" alt="Croatia Port - Boat" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/croatia_boat_sea.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/croatia_boat_sea.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/croatia_boat_sea.jpg" alt="Croatia Boat at Sea" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/croatia_house_old.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/croatia_house_old.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/croatia_house_old.jpg" alt="Croatia Old House" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/croatia_port.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/croatia_port.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/croatia_port.jpg" alt="Croatia Port" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/coroatia_panorama.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/coroatia_panorama.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/coroatia_panorama.jpg" alt="Croatia Panorama" loading="lazy">
                                     </div>
@@ -871,27 +871,27 @@
                         <h3>Trnava</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
-                                <a href="images/Gallery/big/trnava_train_station.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/trnava_train_station.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/trnava_train_station.jpg" alt="Trnava Train Station" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/trnava_bookshop.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/trnava_bookshop.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/trnava_bookshop.jpg" alt="Trnava Bookshop" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/trnava_street_3.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/trnava_street_3.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/trnava_street_3.jpg" alt="Trnava Street 1" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/trnava_street_2.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/trnava_street_2.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/trnava_street_2.jpg" alt="Trnava Street 2" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/trnava_street_1.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/trnava_street_1.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/trnava_street_1.jpg" alt="Trnava Street 3" loading="lazy">
                                     </div>
@@ -904,12 +904,12 @@
                         <h3>Product Photography</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
-                                <a href="images/Gallery/big/iphone_smoke.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/iphone_smoke.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/iphone_smoke.jpg" alt="iPhone Smoke" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/nokia.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/nokia.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/nokia.jpg" alt="Nokia Phone" loading="lazy">
                                     </div>
@@ -922,52 +922,52 @@
                         <h3>Other</h3>
                         <div class="gallery-details">
                             <div class="gallery-grid">
-                                <a href="images/Gallery/big/handlova_railway.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/handlova_railway.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/handlova_railway.jpg" alt="Handlová Railway" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/inspecting_food.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/inspecting_food.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/inspecting_food.jpg" alt="Looking at Food - Train Station Bufet" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/paper_hats.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/paper_hats.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/paper_hats.jpg" alt="Paper Hats" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/photographer_with_camera.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/photographer_with_camera.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/photographer_with_camera.jpg" alt="Photographer with Camera" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/pidgeon_on_statue.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/pidgeon_on_statue.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/pidgeon_on_statue.jpg" alt="Pigeon on Statue" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/rainy_day_market.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/rainy_day_market.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/rainy_day_market.jpg" alt="Rainy Day - Market" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/drummer_high-hat.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/drummer_high-hat.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/drummer_high-hat.jpg" alt="Drummer High-Hat" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/falconeer_firecross.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/falconeer_firecross.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/falconeer_firecross.jpg" alt="Falconer Firecross" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/back_of_man.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/back_of_man.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/back_of_man.jpg" alt="Back of a Man" loading="lazy">
                                     </div>
                                 </a>
-                                <a href="images/Gallery/big/bmw_carwash.jpg" class="gallery-link">
+                                <a href="images/Gallery/lightbox/bmw_carwash.webp" class="gallery-link">
                                     <div class="image-wrapper">
                                         <img src="images/Gallery/small/bmw_carwash.jpg" alt="BMW Car Wash" loading="lazy">
                                     </div>
@@ -996,7 +996,7 @@
         <footer>
             <p style="text-align: center;">
                 Created by Daniel Molda 2024<br>
-                Last updated on <span id="current-date">25.12.2026</span><br>
+                Last updated on <span id="current-date">26.12.2026</span><br>
                 Email: <a href="mailto:danielmolda1@gmail.com">danielmolda1@gmail.com</a><br>
                 View my CV <a href="zivotopis-dmolda.pdf" target="_blank" rel="noopener">here</a>
             </p>

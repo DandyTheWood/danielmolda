@@ -1,3 +1,4 @@
+/* Global reset and document defaults */
 * {
     margin: 0;
     padding: 0;
@@ -22,7 +23,7 @@ ul {
     list-style: none;
 }
 
-/* Side neon waves */
+/* Animated background */
 body::before,
 body::after {
     content: "";
@@ -62,6 +63,7 @@ body::after {
     animation-delay: -1s;
 }
 
+/* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;

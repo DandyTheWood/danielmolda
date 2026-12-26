@@ -19,8 +19,12 @@ document.addEventListener('DOMContentLoaded', () => {
         : pathSegments;
     const basePath = `/${baseSegments.join('/')}`;
     const pageUrlForTarget = targetId => {
-        const sitePath = basePath === '/' ? '/' : `${basePath}/`;
-        return `${sitePath}${window.location.search}#${encodeURIComponent(targetId)}`;
+        const parentSectionId = document.getElementById(targetId)
+            ?.closest('main > section.main')?.id || targetId;
+        const sectionPath = parentSectionId === 'index'
+            ? basePath
+            : `${basePath === '/' ? '' : basePath}/${encodeURIComponent(sectionPathSlugs[parentSectionId] || parentSectionId)}`;
+        return `${sectionPath || '/'}${window.location.search}`;
     };
     internalLinks.forEach(link => {
         link.href = pageUrlForTarget(link.dataset.sectionTarget);

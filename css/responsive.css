@@ -1,7 +1,4 @@
-/* ============================================
-   RESPONSIVE DESIGN - TABLET & DESKTOP (1024px)
-   ============================================ */
-
+/* Compact nested navigation */
 @media (max-width: 851px) {
     .dropdown-content {
         top: 100%;
@@ -65,6 +62,7 @@
     }
 }
 
+/* Tablet and smaller page layout */
 @media (max-width: 1024px) {
     .main {
         flex-direction: column;
@@ -79,7 +77,7 @@
         padding: 3%;
     }
 
-    .d1, .d2 {
+    .d2 {
         width: 100%;
         padding: 3%;
     }
@@ -100,7 +98,7 @@
         width: 100%;
     }
 
-    .d3, .d4 {
+    .d3 {
         width: 95%;
     }
 
@@ -124,48 +122,29 @@
 
 }
 
-/* ============================================
-   RESPONSIVE DESIGN - TABLET (768px)
-   ============================================ */
-
+/* Smaller tablet layout */
 @media (max-width: 768px) {
     .main {
-        flex-direction: column;
-        align-items: center;
         gap: 1.5rem;
         padding: 3%;
     }
 
     .welcome {
-        width: 100%;
         font-size: 1.2rem;
         padding: 2%;
     }
 
-    .d1, .d2 {
-        width: 100%;
+    .d2 {
         padding: 2%;
         border-radius: 8px;
     }
 
     .d2 {
-        width: 100%;
         max-width: 100%;
         padding: 2%;
     }
 
-    .home-portrait {
-        width: 90%;
-        max-width: 300px;
-    }
-
-    .d2 img {
-        width: 100%;
-        max-width: 100%;
-        height: auto;
-    }
-
-    .d3, .d4 {
+    .d3 {
         width: 97%;
         padding: 2%;
     }
@@ -238,10 +217,7 @@
 
 }
 
-/* ============================================
-   RESPONSIVE DESIGN - MOBILE (480px)
-   ============================================ */
-
+/* Phone layout */
 @media (max-width: 480px) {
     /* Navigation fixes for mobile */
     nav {
@@ -249,12 +225,7 @@
     }
 
     .menu-container {
-        display: flex;
-        flex-direction: row;
         gap: 0.5rem;
-        justify-content: space-between;
-        align-items: center;
-        width: 100%;
     }
 
     .dmolda_button {
@@ -262,7 +233,6 @@
         padding: 8px 10px;
         width: auto;
         flex: 1;
-        margin-bottom: 0;
         letter-spacing: 0.5px;
         min-width: 120px;
         white-space: nowrap;
@@ -270,28 +240,13 @@
 
     /* Use JS-driven .open class to show dropdowns on small screens as well */
     .dropdown-content {
-        position: absolute !important;
-        top: 100%;
-        right: 0;
         width: 200px;
         box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.5);
         background-color: rgba(0,0,0,0.9);
         border-top: 1px solid var(--accent-cyan);
         border-radius: 0;
         min-width: auto;
-        transform-origin: top right;
-        transform: translateY(-6px) scale(0.98);
-        opacity: 0;
-        visibility: hidden;
-        pointer-events: none;
         transition: opacity 200ms ease, transform 200ms ease, visibility 200ms;
-    }
-
-    .dropdown.open .dropdown-content {
-        transform: translateY(0) scale(1);
-        opacity: 1;
-        visibility: visible;
-        pointer-events: auto;
     }
 
     .dropdown-content a {
@@ -306,15 +261,11 @@
 
     /* Main layout */
     .main {
-        flex-direction: column;
-        align-items: center;
         gap: 1rem;
         padding: 0;
-        width: 100%;
     }
 
     .welcome {
-        width: 100%;
         font-size: 1rem;
         padding: 1.5rem;
     }
@@ -324,16 +275,14 @@
         font-size: 1.3rem;
     }
 
-    .d1, .d2 {
+    .d2 {
         width: 90%;
         padding: 1.5%;
-        border-radius: 8px;
         margin: 0;
     }
 
     .d2 {
         width: 100%;
-        max-width: 100%;
         padding: 1.5rem;
     }
 
@@ -343,29 +292,17 @@
 
     .d2 img {
         width: 90%;
-        max-width: 100%;
-        height: auto;
     }
 
-    .d3, .d4 {
+    .d3 {
         width: 90%;
         padding: 1.5rem;
         margin: 0;
         box-shadow: none;
     }
 
-    .d3 .img_left,
-    .d3 .img_right {
-        float: none;
-        width: 100%;
-        max-width: 100%;
-        margin: 12px 0;
-    }
-
     table {
         width: 95%;
-        margin: 1rem auto;
-        font-size: 0.9rem;
     }
 
     th, td {

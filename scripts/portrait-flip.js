@@ -44,6 +44,10 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     portrait.addEventListener('click', (event) => {
+        if (back?.dataset.src && !back.hasAttribute('src')) {
+            back.src = back.dataset.src;
+        }
+
         const isFlipped = portrait.classList.toggle('is-flipped');
         portrait.setAttribute('aria-pressed', String(isFlipped));
         portrait.setAttribute('aria-label', isFlipped ? 'Show serious photo' : 'Show funny photo');

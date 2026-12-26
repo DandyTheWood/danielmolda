@@ -1,3 +1,4 @@
+/* Page foundation and background */
 :root {
     color-scheme: dark;
 }
@@ -60,6 +61,7 @@ body::after {
     animation-delay: -1s;
 }
 
+/* 404 page layout */
 .not-found {
     position: relative;
     z-index: 1;
@@ -81,6 +83,7 @@ body::after {
     animation: smooth_appear 500ms cubic-bezier(.22, 1, .36, 1);
 }
 
+/* Error message */
 .error-copy {
     text-align: center;
 }
@@ -131,6 +134,7 @@ body::after {
     line-height: 1.8;
 }
 
+/* Interactive terminal */
 .terminal {
     width: min(100%, 680px);
     justify-self: end;
@@ -174,6 +178,7 @@ body::after {
     font-size: 11px;
 }
 
+/* Terminal output and input */
 .terminal-screen {
     display: flex;
     min-height: 360px;
@@ -296,6 +301,7 @@ body::after {
     animation: cursor-blink 1s steps(1, start) infinite;
 }
 
+/* Return-home link */
 .home-link {
     display: inline-flex;
     align-items: center;
@@ -340,6 +346,7 @@ body::after {
     outline-offset: 4px;
 }
 
+/* Page animations */
 @keyframes smooth_appear {
     from { opacity: 0; }
     to { opacity: 1; }
@@ -370,6 +377,7 @@ body::after {
     50% { visibility: hidden; }
 }
 
+/* Tablet layout */
 @media (max-width: 900px) {
     .not-found {
         min-height: 0;
@@ -387,6 +395,7 @@ body::after {
     }
 }
 
+/* Mobile layout */
 @media (max-width: 600px) {
     .not-found {
         padding: 56px 20px 64px;
@@ -419,12 +428,14 @@ body::after {
     }
 }
 
+/* Narrow phone layout */
 @media (max-width: 360px) {
     .terminal-screen {
         font-size: 12px;
     }
 }
 
+/* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,

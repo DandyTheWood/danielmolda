@@ -1,5 +1,5 @@
 // Loader overlay: hide after page load
-const LOADER_VISIBLE_MS = 500; // keep the splash brief before revealing the page
+const LOADER_VISIBLE_MS = 150;
 let homeEntranceEligible = false;
 let homeEntranceFinishListener;
 let loaderFadeFinished = false;
@@ -54,7 +54,7 @@ function hideLoader() {
                 finishLoaderFade();
             }
         }, { once: true });
-        setTimeout(finishLoaderFade, 500);
+        setTimeout(finishLoaderFade, 300);
     } else if (!overlay) {
         finishLoaderFade();
     }

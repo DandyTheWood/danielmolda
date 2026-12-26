@@ -57,6 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         toggle.addEventListener('click', event => {
             event.preventDefault();
+            event.stopPropagation();
             const willOpen = !menu.classList.contains('open');
             nestedMenus.forEach(sibling => setNestedMenuOpen(sibling, sibling === menu && willOpen));
 
